@@ -163,6 +163,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-No license has been chosen for this project yet. Until one is added, all
-rights are reserved by the author. The Heebo font is licensed under the SIL
+Licensed under the [Apache License, Version 2.0](LICENSE). The Heebo font is licensed under the SIL
 Open Font License.

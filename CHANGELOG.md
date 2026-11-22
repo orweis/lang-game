@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [1.0.0] - 2026-11-20
 
+### License
+- The project is now licensed under the Apache License 2.0 (`LICENSE`).
+
 This release upgrades the framework to clear known security advisories. That
 upgrade is a breaking change for the development setup, hence the major
 version. The game plays the same as before, apart from the fixes listed
